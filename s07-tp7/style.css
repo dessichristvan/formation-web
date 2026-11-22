@@ -1,0 +1,551 @@
+/* ==========================================================
+   TP 7 – Bibliothèque de composants – Les Saveurs d'Adjoua
+   Mobile-first · variables · transitions · animations
+   ========================================================== */
+
+/* ---------- 1. Variables ---------- */
+:root {
+  /* Couleurs */
+  --couleur-principale: #b5452b;
+  --couleur-principale-fonce: #8a3220;
+  --couleur-secondaire: #2a7f62;
+  --couleur-texte: #2b2b2b;
+  --couleur-fond: #fbf7f2;
+  --couleur-surface: #ffffff;
+  --couleur-bordure: #e4ddd3;
+  --couleur-erreur: #c0392b;
+  --couleur-ombre: rgba(0, 0, 0, 0.08);
+  --couleur-ombre-forte: rgba(0, 0, 0, 0.12);
+
+  /* Formes, ombres, durées */
+  --rayon: 10px;
+  --ombre-repos: 0 2px 6px var(--couleur-ombre);
+  --ombre-survol: 0 12px 24px var(--couleur-ombre-forte);
+  --duree: 200ms;
+  --duree-image: 400ms;
+
+  /* Espaces */
+  --espace: 1rem;
+  --espace-grand: 2rem;
+}
+
+/* ---------- 2. Base ---------- */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+.corps {
+  margin: 0;
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--couleur-texte);
+  background-color: var(--couleur-fond);
+}
+
+.page-titre,
+.titre-section,
+.carte-titre,
+.nom-site {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  line-height: 1.2;
+}
+
+.note {
+  margin: 0.75rem 0 0;
+  font-size: 0.875rem;
+  opacity: 0.8;
+}
+
+/* ---------- 3. En-tête et panier ---------- */
+.en-tete {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--espace);
+  padding: var(--espace) var(--espace-grand);
+  background-color: var(--couleur-secondaire);
+  color: #ffffff;
+}
+
+.nom-site {
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+.panier {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.25rem 0.5rem;
+  font-weight: 600;
+  color: #ffffff;
+  text-decoration: none;
+  border-radius: var(--rayon);
+}
+
+.panier-compteur {
+  display: inline-block; /* transform ne s'applique pas à un élément inline */
+  min-width: 1.75rem;
+  padding: 0.125rem 0.5rem;
+  text-align: center;
+  font-size: 0.875rem;
+  font-weight: 700;
+  color: #ffffff;
+  background-color: var(--couleur-principale);
+  border-radius: 1rem;
+  animation: pulsation 1.6s ease-in-out infinite;
+}
+
+/* ---------- 4. Structure de la page ---------- */
+.page {
+  max-width: 64rem;
+  margin: 0 auto;
+  padding: var(--espace-grand) var(--espace);
+}
+
+.section {
+  margin-bottom: var(--espace-grand);
+  padding: var(--espace-grand) var(--espace);
+  background-color: var(--couleur-surface);
+  color: var(--couleur-texte);
+  border: 1px solid var(--couleur-bordure);
+  border-radius: var(--rayon);
+  animation: apparition 500ms ease-out both;
+}
+
+.section:nth-child(2) { animation-delay: 80ms; }
+.section:nth-child(3) { animation-delay: 160ms; }
+.section:nth-child(4) { animation-delay: 240ms; }
+.section:nth-child(5) { animation-delay: 320ms; }
+.section:nth-child(6) { animation-delay: 400ms; }
+.section:nth-child(7) { animation-delay: 480ms; }
+.section:nth-child(8) { animation-delay: 560ms; }
+
+.page-titre {
+  font-size: 2rem;
+  color: var(--couleur-principale-fonce);
+}
+
+.intro-texte {
+  max-width: 40rem;
+  margin: 0.75rem 0 0;
+}
+
+.titre-section {
+  margin-bottom: var(--espace-grand);
+  font-size: 1.5rem;
+  color: var(--couleur-principale-fonce);
+}
+
+/* Trait décoratif sous chaque titre de section */
+.titre-section::after {
+  content: "";
+  display: block;
+  width: 3rem;
+  height: 3px;
+  margin-top: 0.4rem;
+  background-color: var(--couleur-principale);
+}
+
+/* ---------- 5. Nuancier ---------- */
+.nuancier {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--espace);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.pastille-carte {
+  display: grid;
+  grid-template-columns: 3.5rem 1fr;
+  grid-template-areas:
+    "pastille nom"
+    "pastille variable";
+  column-gap: var(--espace);
+  align-items: center;
+}
+
+.pastille {
+  grid-area: pastille;
+  width: 3.5rem;
+  height: 3.5rem;
+  border: 1px solid var(--couleur-bordure);
+  border-radius: 50%;
+}
+
+.pastille-nom {
+  grid-area: nom;
+  align-self: end;
+  font-weight: 700;
+}
+
+.pastille-variable {
+  grid-area: variable;
+  align-self: start;
+  font-size: 0.8125rem;
+}
+
+.pastille-principale { background-color: var(--couleur-principale); }
+.pastille-principale-fonce { background-color: var(--couleur-principale-fonce); }
+.pastille-secondaire { background-color: var(--couleur-secondaire); }
+.pastille-texte { background-color: var(--couleur-texte); }
+.pastille-fond { background-color: var(--couleur-fond); }
+.pastille-surface { background-color: var(--couleur-surface); }
+.pastille-bordure { background-color: var(--couleur-bordure); }
+.pastille-erreur { background-color: var(--couleur-erreur); }
+
+/* ---------- 6. Boutons ---------- */
+.groupe-boutons {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--espace);
+}
+
+.bouton {
+  display: inline-block;
+  padding: 0.75rem 1.5rem;
+  font: inherit;
+  font-weight: 700;
+  line-height: 1.2;
+  color: #ffffff;
+  text-align: center;
+  text-decoration: none;
+  background-color: var(--couleur-principale);
+  border: 2px solid var(--couleur-principale);
+  border-radius: var(--rayon);
+  cursor: pointer;
+  transition:
+    background-color var(--duree) ease,
+    border-color var(--duree) ease,
+    color var(--duree) ease,
+    transform var(--duree) ease;
+}
+
+.bouton:hover:not(:disabled) {
+  background-color: var(--couleur-principale-fonce);
+  border-color: var(--couleur-principale-fonce);
+}
+
+.bouton:active:not(:disabled) {
+  transform: scale(0.96);
+}
+
+.bouton:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Bouton à contour : se remplit au survol */
+.bouton-contour {
+  color: var(--couleur-principale);
+  background-color: transparent;
+}
+
+.bouton-contour:hover:not(:disabled) {
+  color: #ffffff;
+  background-color: var(--couleur-principale);
+  border-color: var(--couleur-principale);
+}
+
+/* Lien fléché : la flèche avance au survol */
+.lien-fleche {
+  display: inline-block;
+  padding: 0.25rem 0;
+  font-weight: 700;
+  color: var(--couleur-principale);
+  text-decoration: none;
+  transition: color var(--duree) ease;
+}
+
+.lien-fleche::after {
+  content: "→";
+  display: inline-block;
+  margin-left: 0.4rem;
+  transition: transform var(--duree) ease;
+}
+
+.lien-fleche:hover,
+.lien-fleche:focus-visible {
+  color: var(--couleur-principale-fonce);
+}
+
+.lien-fleche:hover::after,
+.lien-fleche:focus-visible::after {
+  transform: translateX(6px);
+}
+
+.lien-fleche:active {
+  color: var(--couleur-principale);
+}
+
+/* Focus clavier visible partout */
+.bouton:focus-visible,
+.lien-fleche:focus-visible,
+.panier:focus-visible,
+.champ:focus-visible {
+  outline: 3px solid var(--couleur-secondaire);
+  outline-offset: 3px;
+}
+
+.en-tete .panier:focus-visible {
+  outline-color: #ffffff;
+}
+
+/* ---------- 7. Cartes ---------- */
+.cartes {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--espace-grand);
+}
+
+.carte {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background-color: var(--couleur-surface);
+  border: 1px solid var(--couleur-bordure);
+  border-radius: var(--rayon);
+  box-shadow: var(--ombre-repos);
+  transition:
+    transform var(--duree) ease,
+    box-shadow var(--duree) ease;
+}
+
+.carte:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--ombre-survol);
+}
+
+.carte-cadre {
+  overflow: hidden;
+}
+
+.carte-image {
+  display: block;
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+  transition: transform var(--duree-image) ease;
+}
+
+.carte:hover .carte-image {
+  transform: scale(1.05);
+}
+
+.carte-corps {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.5rem;
+  padding: var(--espace) 1.25rem 1.25rem;
+}
+
+.carte-titre {
+  font-size: 1.25rem;
+  color: var(--couleur-principale-fonce);
+}
+
+.carte-texte {
+  margin: 0;
+}
+
+/* Badge : sa couleur vient d'une variable redéfinie par la carte */
+.badge {
+  display: inline-block;
+  padding: 0.125rem 0.75rem;
+  font-size: 0.8125rem;
+  font-weight: 700;
+  color: #ffffff;
+  background-color: var(--couleur-badge, var(--couleur-principale));
+  border-radius: 1rem;
+}
+
+.carte-secondaire {
+  --couleur-badge: var(--couleur-secondaire);
+}
+
+/* ---------- 8. Formulaire ---------- */
+.formulaire {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  max-width: 28rem;
+}
+
+.libelle {
+  margin-bottom: 0.375rem;
+  font-weight: 600;
+}
+
+.obligatoire::after {
+  content: " *";
+  color: var(--couleur-erreur);
+}
+
+.champ {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  font: inherit;
+  color: var(--couleur-texte);
+  background-color: var(--couleur-surface);
+  border: 2px solid var(--couleur-bordure);
+  border-radius: var(--rayon);
+  transition: border-color var(--duree) ease;
+}
+
+.champ::placeholder {
+  font-style: italic;
+  opacity: 0.6;
+}
+
+.champ:user-invalid {
+  border-color: var(--couleur-erreur);
+}
+
+.champ:user-valid {
+  border-color: var(--couleur-secondaire);
+}
+
+.formulaire .bouton {
+  margin-top: var(--espace);
+}
+
+/* ---------- 9. Témoignage ---------- */
+.temoignage {
+  position: relative;
+  max-width: 40rem;
+  margin: 0;
+  padding: 2.5rem var(--espace) var(--espace) 4rem;
+  background-color: var(--couleur-fond);
+  border-left: 4px solid var(--couleur-secondaire);
+  border-radius: var(--rayon);
+}
+
+.temoignage::before {
+  content: "\201C";
+  position: absolute;
+  top: 0;
+  left: 1rem;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 5rem;
+  line-height: 1;
+  color: var(--couleur-principale);
+}
+
+.temoignage-texte {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.25rem;
+  font-style: italic;
+}
+
+.temoignage-auteur {
+  margin-top: 0.75rem;
+  font-size: 0.9375rem;
+  font-weight: 700;
+  color: var(--couleur-secondaire);
+}
+
+/* ---------- 10. Animations ---------- */
+.demo-animations {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--espace-grand);
+}
+
+.demo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 10rem;
+  padding: var(--espace);
+  background-color: var(--couleur-fond);
+  border: 1px solid var(--couleur-bordure);
+  border-radius: var(--rayon);
+}
+
+.chargement {
+  width: 2.5rem;
+  height: 2.5rem;
+  border: 4px solid var(--couleur-bordure);
+  border-top-color: var(--couleur-principale);
+  border-radius: 50%;
+  animation: tourner 0.9s linear infinite;
+}
+
+@keyframes apparition {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes tourner {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes pulsation {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.2); }
+}
+
+/* ---------- 11. Thème sombre : variables redéfinies seulement ---------- */
+.theme-sombre {
+  --couleur-principale: #d4664a;
+  --couleur-principale-fonce: #b5452b;
+  --couleur-secondaire: #4fbf98;
+  --couleur-texte: #f1ebe3;
+  --couleur-fond: #1f1b18;
+  --couleur-surface: #2a2521;
+  --couleur-bordure: #4a423b;
+}
+
+/* ---------- 12. Tablette et plus ---------- */
+@media (min-width: 40rem) {
+  .nuancier {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .cartes {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .section {
+    padding: var(--espace-grand);
+  }
+}
+
+@media (min-width: 64rem) {
+  .nuancier {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .page-titre {
+    font-size: 2.75rem;
+  }
+}
+
+/* ---------- 13. Mouvement réduit (toujours en dernier) ---------- */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
