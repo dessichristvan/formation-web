@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Bibliothèque de composants du blog Les Saveurs d'Adjoua : couleurs, boutons, cartes, formulaire, animations et thème sombre.">
+  <title>Bibliothèque de composants – Les Saveurs d'Adjoua</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="corps">
+
+  <header class="en-tete">
+    <p class="nom-site">Les Saveurs d'Adjoua</p>
+    <a class="panier" href="#panier" aria-label="Panier : 3 articles">
+      Panier <span class="panier-compteur">3</span>
+    </a>
+  </header>
+
+  <main class="page">
+
+    <div class="intro section">
+      <h1 class="page-titre">Bibliothèque de composants</h1>
+      <p class="intro-texte">Chaque élément de l'interface du blog, avec ses états. Utilisez la touche Tab pour parcourir la page au clavier.</p>
+    </div>
+
+    <!-- 1. Couleurs -->
+    <section class="section" aria-labelledby="titre-couleurs">
+      <h2 class="titre-section" id="titre-couleurs">Couleurs</h2>
+      <ul class="nuancier">
+        <li class="pastille-carte">
+          <span class="pastille pastille-principale" aria-hidden="true"></span>
+          <span class="pastille-nom">Principale</span>
+          <code class="pastille-variable">--couleur-principale</code>
+        </li>
+        <li class="pastille-carte">
+          <span class="pastille pastille-principale-fonce" aria-hidden="true"></span>
+          <span class="pastille-nom">Principale foncée</span>
+          <code class="pastille-variable">--couleur-principale-fonce</code>
+        </li>
+        <li class="pastille-carte">
+          <span class="pastille pastille-secondaire" aria-hidden="true"></span>
+          <span class="pastille-nom">Secondaire</span>
+          <code class="pastille-variable">--couleur-secondaire</code>
+        </li>
+        <li class="pastille-carte">
+          <span class="pastille pastille-texte" aria-hidden="true"></span>
+          <span class="pastille-nom">Texte</span>
+          <code class="pastille-variable">--couleur-texte</code>
+        </li>
+        <li class="pastille-carte">
+          <span class="pastille pastille-fond" aria-hidden="true"></span>
+          <span class="pastille-nom">Fond</span>
+          <code class="pastille-variable">--couleur-fond</code>
+        </li>
+        <li class="pastille-carte">
+          <span class="pastille pastille-surface" aria-hidden="true"></span>
+          <span class="pastille-nom">Surface</span>
+          <code class="pastille-variable">--couleur-surface</code>
+        </li>
+        <li class="pastille-carte">
+          <span class="pastille pastille-bordure" aria-hidden="true"></span>
+          <span class="pastille-nom">Bordure</span>
+          <code class="pastille-variable">--couleur-bordure</code>
+        </li>
+        <li class="pastille-carte">
+          <span class="pastille pastille-erreur" aria-hidden="true"></span>
+          <span class="pastille-nom">Erreur</span>
+          <code class="pastille-variable">--couleur-erreur</code>
+        </li>
+      </ul>
+    </section>
+
+    <!-- 2. Boutons -->
+    <section class="section" aria-labelledby="titre-boutons">
+      <h2 class="titre-section" id="titre-boutons">Boutons</h2>
+      <div class="groupe-boutons">
+        <a href="#" class="bouton">S'abonner</a>
+        <a href="#" class="bouton bouton-contour">Voir les recettes</a>
+        <a href="#" class="lien-fleche">Lire la suite</a>
+        <button type="button" class="bouton" disabled>Bientôt disponible</button>
+      </div>
+      <p class="note">Survolez, naviguez au clavier (Tab) et cliquez : chaque état est visible. Le bouton désactivé ne réagit pas.</p>
+    </section>
+
+    <!-- 3. Cartes -->
+    <section class="section" aria-labelledby="titre-cartes">
+      <h2 class="titre-section" id="titre-cartes">Cartes</h2>
+      <div class="cartes">
+
+        <article class="carte">
+          <div class="carte-cadre">
+            <img class="carte-image" src="images/garba-800.webp" srcset="images/garba-400.webp 400w, images/garba-800.webp 800w" sizes="(min-width: 40rem) 50vw, 100vw" width="800" height="600" alt="Assiette de garba : attiéké, thon frit et piment frais">
+          </div>
+          <div class="carte-corps">
+            <span class="badge">Recettes</span>
+            <h3 class="carte-titre">Le vrai garba d'Abidjan</h3>
+            <p class="carte-texte">Attiéké bien égrené, thon frit croustillant et piment frais.</p>
+            <a href="#" class="lien-fleche">Lire la suite</a>
+          </div>
+        </article>
+
+        <article class="carte carte-secondaire">
+          <div class="carte-cadre">
+            <img class="carte-image" src="images/gnamakoudji.webp" width="640" height="427" alt="Verre de jus de gingembre glacé">
+          </div>
+          <div class="carte-corps">
+            <span class="badge">Boissons</span>
+            <h3 class="carte-titre">Le gnamakoudji maison</h3>
+            <p class="carte-texte">Un jus de gingembre bien piquant, à préparer la veille.</p>
+            <a href="#" class="lien-fleche">Lire la suite</a>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- 4. Champ de formulaire -->
+    <section class="section" aria-labelledby="titre-formulaire">
+      <h2 class="titre-section" id="titre-formulaire">Champ de formulaire</h2>
+      <form class="formulaire" action="#" method="post">
+        <label class="libelle obligatoire" for="email">Adresse e-mail</label>
+        <input class="champ" type="email" id="email" name="email" placeholder="prenom@exemple.ci" autocomplete="email" required>
+        <p class="note">Tapez une adresse, puis quittez le champ : la bordure devient verte ou rouge.</p>
+        <button type="submit" class="bouton">S'abonner</button>
+      </form>
+    </section>
+
+    <!-- 5. Témoignage -->
+    <section class="section" aria-labelledby="titre-temoignage">
+      <h2 class="titre-section" id="titre-temoignage">Témoignage</h2>
+      <blockquote class="temoignage">
+        <p class="temoignage-texte">J'ai enfin réussi mon attiéké comme au maquis. Les astuces d'Adjoua changent tout.</p>
+        <footer class="temoignage-auteur">Awa K., lectrice à Yopougon</footer>
+      </blockquote>
+    </section>
+
+    <!-- 6. Animations -->
+    <section class="section" aria-labelledby="titre-animations">
+      <h2 class="titre-section" id="titre-animations">Animations</h2>
+      <div class="demo-animations">
+        <div class="demo">
+          <div class="chargement" role="status" aria-label="Chargement en cours"></div>
+          <p class="note">Indicateur de chargement</p>
+        </div>
+        <div class="demo">
+          <span class="panier-compteur">3</span>
+          <p class="note">Compteur du panier</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Thème sombre -->
+    <section class="section theme-sombre" aria-labelledby="titre-sombre">
+      <h2 class="titre-section" id="titre-sombre">Thème sombre</h2>
+      <div class="groupe-boutons">
+        <a href="#" class="bouton">S'abonner</a>
+        <a href="#" class="bouton bouton-contour">Voir les recettes</a>
+        <a href="#" class="lien-fleche">Lire la suite</a>
+        <button type="button" class="bouton" disabled>Bientôt disponible</button>
+      </div>
+      <p class="note">Mêmes composants : seules les variables sont redéfinies sur cette section.</p>
+    </section>
+
+  </main>
+
+  <footer class="pied">
+    <p class="pied-texte">Les Saveurs d'Adjoua – bibliothèque de composants</p>
+  </footer>
+
+</body>
+</html>
