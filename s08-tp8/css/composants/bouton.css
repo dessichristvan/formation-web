@@ -1,0 +1,52 @@
+/* Variables du bloc : les modificateurs ne changent que ces valeurs */
+.bouton {
+  --bouton-fond: var(--couleur-principale);
+  --bouton-texte: var(--couleur-blanc);
+  --bouton-bordure: var(--couleur-principale);
+  --bouton-fond-survol: var(--couleur-principale-fonce);
+  --bouton-texte-survol: var(--couleur-blanc);
+  --bouton-bordure-survol: var(--couleur-principale-fonce);
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.75rem 1.5rem;
+  border: 2px solid var(--bouton-bordure);
+  border-radius: var(--rayon-bouton);
+  background-color: var(--bouton-fond);
+  color: var(--bouton-texte);
+  font-family: var(--police-titres);
+  font-size: 1rem;
+  font-weight: 500;
+  line-height: 1.5;
+  text-align: center;
+  text-decoration: none;
+  transition: background-color 0.2s, color 0.2s, border-color 0.2s;
+}
+
+.bouton:hover {
+  background-color: var(--bouton-fond-survol);
+  color: var(--bouton-texte-survol);
+  border-color: var(--bouton-bordure-survol);
+}
+
+.bouton:active { transform: translateY(1px); }
+
+.bouton--petit { padding: 0.5rem 1rem; font-size: 0.875rem; }
+
+.bouton--contour {
+  --bouton-fond: transparent;
+  --bouton-texte: var(--couleur-principale);
+  --bouton-fond-survol: var(--couleur-principale);
+  --bouton-texte-survol: var(--couleur-blanc);
+  --bouton-bordure-survol: var(--couleur-principale);
+}
+
+.bouton--secondaire {
+  --bouton-fond: var(--couleur-mangue);
+  --bouton-texte: var(--couleur-principale-fonce);
+  --bouton-bordure: var(--couleur-mangue);
+  --bouton-fond-survol: var(--couleur-brume);
+  --bouton-texte-survol: var(--couleur-principale-fonce);
+  --bouton-bordure-survol: var(--couleur-brume);
+}

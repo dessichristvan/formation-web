@@ -1,0 +1,29 @@
+/* Structure : conteneur, sections, grilles de page */
+.conteneur {
+  width: 100%;
+  max-width: var(--largeur-conteneur);
+  margin-inline: auto;
+  padding-inline: var(--espace-3);
+}
+
+.section { padding-block: var(--espace-6); }
+.section--blanche { background-color: var(--couleur-blanc); }
+
+/* L'espace entre les cartes est une variable, redéfinie par les modificateurs */
+.grille {
+  display: grid;
+  gap: var(--grille-gap, var(--espace-3));
+}
+.grille--tarifs { --grille-gap: var(--espace-6); } /* 48 : place pour le badge */
+
+@media (min-width: 48em) {
+  .section { padding-block: var(--espace-10); }
+  .grille--avantages { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+
+@media (min-width: 64em) {
+  .grille--tarifs {
+    --grille-gap: var(--espace-3);
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}

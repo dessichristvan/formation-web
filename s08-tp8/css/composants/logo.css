@@ -1,0 +1,10 @@
+.logo {
+  color: var(--logo-couleur, var(--couleur-principale));
+  font-family: var(--police-titres);
+  font-size: 1.125rem;
+  font-weight: 700;
+  line-height: 1.2;
+  text-decoration: none;
+}
+.logo__point { color: var(--couleur-mangue); }
+.logo--clair { --logo-couleur: var(--couleur-blanc); }

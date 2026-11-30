@@ -1,0 +1,8 @@
+.surtitre {
+  color: var(--couleur-mangue-lisible);
+  font-size: 0.875rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  line-height: 1.6;
+  text-transform: uppercase;
+}
