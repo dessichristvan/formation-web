@@ -1,0 +1,30 @@
+.entete {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background-color: var(--couleur-blanc);
+  border-bottom: 1px solid var(--couleur-bordure);
+}
+
+/* Mobile : logo + bouton, puis le menu sur sa propre ligne, centré */
+.entete__interieur {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--espace-1) var(--espace-2);
+  padding-block: var(--espace-2);
+}
+.entete__logo { order: 1; }
+.entete__bouton { order: 2; }
+.entete__nav { order: 3; flex-basis: 100%; }
+
+@media (min-width: 48em) {
+  .entete__interieur {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+  }
+  .entete__logo { order: 0; justify-self: start; }
+  .entete__nav { order: 0; flex-basis: auto; }
+  .entete__bouton { order: 0; justify-self: end; }
+}

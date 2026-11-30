@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Le Comptoir Numérique · Coworking à Cocody</title>
+  <meta name="description" content="Espace de coworking à Cocody : postes en open space, bureaux fermés et salle de réunion, du lundi au samedi de 8 h à 20 h.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;600&amp;family=Space+Grotesk:wght@500;700&amp;display=swap">
+
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/composants/logo.css">
+  <link rel="stylesheet" href="css/composants/bouton.css">
+  <link rel="stylesheet" href="css/composants/surtitre.css">
+  <link rel="stylesheet" href="css/composants/entete.css">
+  <link rel="stylesheet" href="css/composants/menu.css">
+  <link rel="stylesheet" href="css/composants/accueil.css">
+  <link rel="stylesheet" href="css/composants/intro-section.css">
+  <link rel="stylesheet" href="css/composants/avantage.css">
+  <link rel="stylesheet" href="css/composants/tarif.css">
+  <link rel="stylesheet" href="css/composants/temoignage.css">
+  <link rel="stylesheet" href="css/composants/appel.css">
+  <link rel="stylesheet" href="css/composants/pied.css">
+  <link rel="stylesheet" href="css/utilitaires.css">
+</head>
+<body>
+
+  <header class="entete">
+    <div class="entete__interieur conteneur">
+      <a class="logo entete__logo" href="#">Le Comptoir<span class="logo__point">.</span></a>
+      <nav class="entete__nav" aria-label="Navigation principale">
+        <ul class="menu">
+          <li><a class="menu__lien" href="#espaces">Espaces</a></li>
+          <li><a class="menu__lien" href="#tarifs">Tarifs</a></li>
+          <li><a class="menu__lien" href="#avis">Avis</a></li>
+          <li><a class="menu__lien" href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <a class="entete__bouton bouton bouton--petit" href="#contact">Réserver une visite</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="accueil section" aria-labelledby="titre-accueil">
+      <div class="accueil__interieur conteneur">
+        <div class="accueil__contenu">
+          <p class="surtitre accueil__surtitre">Coworking à Cocody</p>
+          <h1 class="accueil__titre" id="titre-accueil">Un bureau calme, une connexion fiable, une communauté.</h1>
+          <p class="accueil__intro">Postes en open space, bureaux fermés et salle de réunion, ouverts du lundi au samedi de 8&nbsp;h à 20&nbsp;h.</p>
+          <div class="accueil__actions">
+            <a class="bouton" href="#contact">Réserver une visite</a>
+            <a class="bouton bouton--contour" href="#tarifs">Voir les tarifs</a>
+          </div>
+        </div>
+        <img class="accueil__image"
+             src="images/espace-800.webp"
+             srcset="images/espace-480.webp 480w, images/espace-800.webp 800w"
+             sizes="(min-width: 70em) 488px, (min-width: 48em) 45vw, calc(100vw - 3rem)"
+             width="800" height="640"
+             alt="Poste de travail près d’une grande fenêtre, avec un ordinateur portable, un écran et des plantes vertes">
+      </div>
+    </section>
+
+    <section class="section" id="espaces" aria-labelledby="titre-avantages">
+      <div class="conteneur">
+        <div class="intro-section">
+          <p class="surtitre">Pourquoi nous choisir</p>
+          <h2 class="intro-section__titre" id="titre-avantages">Tout pour bien travailler</h2>
+        </div>
+        <div class="grille grille--avantages">
+          <article class="avantage">
+            <span class="avantage__numero" aria-hidden="true">01</span>
+            <h3 class="avantage__titre">Fibre et groupe électrogène</h3>
+            <p class="avantage__texte">Une connexion de secours et un groupe électrogène&nbsp;: vous restez en ligne même pendant une coupure.</p>
+          </article>
+          <article class="avantage">
+            <span class="avantage__numero" aria-hidden="true">02</span>
+            <h3 class="avantage__titre">Café et espace détente</h3>
+            <p class="avantage__texte">Café, thé et eau à volonté, et une terrasse pour souffler entre deux appels.</p>
+          </article>
+          <article class="avantage">
+            <span class="avantage__numero" aria-hidden="true">03</span>
+            <h3 class="avantage__titre">Salle de réunion</h3>
+            <p class="avantage__texte">Huit places et un écran, réservables à l’heure pour recevoir vos clients.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--blanche" id="tarifs" aria-labelledby="titre-tarifs">
+      <div class="conteneur">
+        <div class="intro-section">
+          <p class="surtitre">Tarifs</p>
+          <h2 class="intro-section__titre" id="titre-tarifs">Une formule pour chaque rythme</h2>
+        </div>
+        <div class="grille grille--tarifs">
+          <article class="tarif">
+            <h3 class="tarif__titre">Journée</h3>
+            <p class="tarif__prix">5&nbsp;000&nbsp;F&nbsp;CFA <span class="tarif__unite">/ jour</span></p>
+            <ul class="tarif__liste">
+              <li>Poste en open space</li>
+              <li>Wi-Fi fibre</li>
+              <li>Café inclus</li>
+            </ul>
+            <a class="tarif__bouton bouton bouton--contour" href="#contact" aria-label="Choisir la formule Journée">Choisir</a>
+          </article>
+          <article class="tarif tarif--vedette">
+            <span class="tarif__badge">Le plus choisi</span>
+            <h3 class="tarif__titre">Mensuel</h3>
+            <p class="tarif__prix">60&nbsp;000&nbsp;F&nbsp;CFA <span class="tarif__unite">/ mois</span></p>
+            <ul class="tarif__liste">
+              <li>Poste fixe réservé</li>
+              <li>Casier personnel</li>
+              <li>4&nbsp;h de salle de réunion</li>
+            </ul>
+            <a class="tarif__bouton bouton bouton--secondaire" href="#contact" aria-label="Choisir la formule Mensuel">Choisir</a>
+          </article>
+          <article class="tarif">
+            <h3 class="tarif__titre">Bureau privé</h3>
+            <p class="tarif__prix">150&nbsp;000&nbsp;F&nbsp;CFA <span class="tarif__unite">/ mois</span></p>
+            <ul class="tarif__liste">
+              <li>Bureau fermé, 2 à 4 personnes</li>
+              <li>Domiciliation de l’entreprise</li>
+              <li>10&nbsp;h de salle de réunion</li>
+            </ul>
+            <a class="tarif__bouton bouton bouton--contour" href="#contact" aria-label="Choisir la formule Bureau privé">Choisir</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="avis" aria-labelledby="titre-avis">
+      <h2 class="visuellement-cache" id="titre-avis">Avis de nos membres</h2>
+      <figure class="temoignage conteneur">
+        <span class="temoignage__guillemet" aria-hidden="true">«</span>
+        <blockquote class="temoignage__citation">Depuis que je travaille au Comptoir, je ne perds plus mes journées à cause des coupures. Et j’y ai trouvé deux clients&nbsp;!</blockquote>
+        <figcaption class="temoignage__auteur"><strong class="temoignage__nom">Koffi A.</strong>, développeur indépendant</figcaption>
+      </figure>
+    </section>
+
+    <section class="appel section" id="contact" aria-labelledby="titre-appel">
+      <div class="appel__interieur conteneur">
+        <h2 class="appel__titre" id="titre-appel">Venez essayer une journée gratuite</h2>
+        <p class="appel__texte">Sur rendez-vous, du lundi au samedi.</p>
+        <a class="appel__bouton bouton bouton--secondaire" href="tel:+2250700000000">Appeler le 07&nbsp;00&nbsp;00&nbsp;00&nbsp;00</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pied">
+    <div class="pied__interieur conteneur">
+      <p class="logo logo--clair">Le Comptoir<span class="logo__point">.</span></p>
+      <p class="pied__texte">Cocody, Abidjan · Du lundi au samedi, de 8&nbsp;h à 20&nbsp;h</p>
+      <p class="pied__texte">Espace fictif créé pour l’exercice</p>
+    </div>
+  </footer>
+
+</body>
+</html>

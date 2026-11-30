@@ -1,0 +1,53 @@
+.accueil__interieur {
+  display: grid;
+  gap: var(--espace-4);
+  align-items: center;
+}
+
+.accueil__surtitre { margin-bottom: var(--espace-2); }
+
+.accueil__titre {
+  margin-bottom: var(--espace-3);
+  font-size: 2.25rem;
+}
+
+.accueil__intro {
+  max-width: var(--largeur-intro);
+  margin-bottom: var(--espace-4);
+  color: var(--couleur-encre-douce);
+  font-size: 1.125rem;
+}
+
+.accueil__actions {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--espace-2);
+}
+
+.accueil__image {
+  width: 100%;
+  aspect-ratio: 5 / 4;
+  object-fit: cover;
+  border-radius: var(--rayon-carte);
+}
+
+@media (min-width: 48em) {
+  .accueil__interieur {
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+    gap: var(--espace-4);
+  }
+  .accueil__titre { font-size: 2.75rem; }
+  .accueil__actions { flex-direction: row; }
+}
+
+/* Titre à 56 px et grand espace seulement quand la colonne est assez large */
+@media (min-width: 64em) {
+  .accueil__interieur { gap: var(--espace-10); }
+  .accueil__titre { font-size: 3.5rem; }
+}
+
+/* Grand écran : la photo mesure 488 px, comme dans la maquette */
+@media (min-width: 75em) {
+  .accueil__interieur { grid-template-columns: minmax(0, 1fr) minmax(0, 30.5rem); }
+}

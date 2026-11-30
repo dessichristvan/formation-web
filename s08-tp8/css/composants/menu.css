@@ -1,0 +1,23 @@
+.menu {
+  display: flex;
+  justify-content: center;
+  gap: var(--espace-3);
+  padding: 0;
+  list-style: none;
+}
+
+.menu__lien {
+  color: var(--couleur-encre);
+  font-size: 0.9375rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+.menu__lien:hover {
+  color: var(--couleur-principale);
+  text-decoration: underline;
+  text-underline-offset: 0.35em;
+}
+
+@media (min-width: 48em) {
+  .menu { gap: var(--espace-4); }
+}
