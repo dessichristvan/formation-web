@@ -1,0 +1,72 @@
+/* Variables du bloc, redéfinies par le modificateur --vedette */
+.tarif {
+  --tarif-fond: var(--couleur-sable);
+  --tarif-bordure: var(--couleur-bordure);
+  --tarif-titre: var(--couleur-principale);
+  --tarif-prix: var(--couleur-principale);
+  --tarif-texte: var(--couleur-encre-douce);
+  --focus-couleur: var(--couleur-mangue-lisible);
+
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  padding: var(--espace-4);
+  border: 1px solid var(--tarif-bordure);
+  border-radius: var(--rayon-carte);
+  background-color: var(--tarif-fond);
+  color: var(--tarif-texte);
+}
+
+.tarif--vedette {
+  --tarif-fond: var(--couleur-principale);
+  --tarif-bordure: var(--couleur-principale);
+  --tarif-titre: var(--couleur-blanc);
+  --tarif-prix: var(--couleur-blanc);
+  --tarif-texte: var(--couleur-brume);
+  --focus-couleur: var(--couleur-brume);
+  box-shadow: var(--ombre-carte);
+}
+
+.tarif__badge {
+  position: absolute;
+  top: 0;
+  left: var(--espace-4);
+  transform: translateY(-50%);
+  padding: 0.25rem 0.75rem;
+  border-radius: var(--rayon-pilule);
+  background-color: var(--couleur-mangue);
+  color: var(--couleur-principale-fonce);
+  font-family: var(--police-titres);
+  font-size: 0.75rem;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.tarif__titre { margin-bottom: var(--espace-2); color: var(--tarif-titre); font-size: 1.25rem; }
+
+.tarif__prix {
+  margin-bottom: var(--espace-2);
+  color: var(--tarif-prix);
+  font-family: var(--police-titres);
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.tarif__unite {
+  color: var(--tarif-texte);
+  font-family: var(--police-texte);
+  font-size: 0.875rem;
+  font-weight: 400;
+}
+
+.tarif__liste {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: var(--espace-1);
+  margin-bottom: var(--espace-4);
+  padding-left: 1.25rem;
+}
+
+.tarif__bouton { width: 100%; }

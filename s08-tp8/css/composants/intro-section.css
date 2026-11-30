@@ -1,0 +1,7 @@
+.intro-section { margin-bottom: var(--espace-4); }
+
+.intro-section__titre { font-size: 1.75rem; }
+
+@media (min-width: 48em) {
+  .intro-section__titre { font-size: 2.25rem; }
+}
