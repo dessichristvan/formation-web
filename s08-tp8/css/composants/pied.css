@@ -1,0 +1,24 @@
+.pied {
+  --focus-couleur: var(--couleur-brume);
+  background-color: var(--couleur-principale-fonce);
+  color: var(--couleur-brume);
+  font-size: 0.875rem;
+}
+
+.pied__interieur {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--espace-1);
+  padding-block: var(--espace-4);
+  text-align: center;
+}
+
+@media (min-width: 48em) {
+  .pied__interieur {
+    flex-direction: row;
+    justify-content: space-between;
+    gap: var(--espace-3);
+    text-align: left;
+  }
+}

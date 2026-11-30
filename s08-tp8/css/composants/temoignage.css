@@ -1,0 +1,30 @@
+.temoignage {
+  max-width: 52rem;
+  text-align: center;
+}
+
+.temoignage__guillemet {
+  display: block;
+  color: var(--couleur-mangue);
+  font-family: var(--police-titres);
+  font-size: 2.5rem;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.temoignage__citation {
+  margin-bottom: var(--espace-3);
+  color: var(--couleur-principale);
+  font-family: var(--police-titres);
+  font-size: 1.25rem;
+  font-weight: 500;
+  line-height: 1.4;
+}
+
+.temoignage__auteur { color: var(--couleur-encre-douce); }
+
+.temoignage__nom { color: var(--couleur-encre); font-weight: 600; }
+
+@media (min-width: 48em) {
+  .temoignage__citation { font-size: 1.75rem; }
+}
