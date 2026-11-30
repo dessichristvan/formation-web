@@ -1,0 +1,40 @@
+/* Seules règles sur des balises : box-sizing, body, titres, liens, images, focus */
+*, *::before, *::after { box-sizing: border-box; }
+
+html { scroll-padding-top: 7rem; } /* l'en-tête reste visible : on évite qu'il cache les ancres */
+
+@media (prefers-reduced-motion: no-preference) {
+  html { scroll-behavior: smooth; }
+}
+
+body {
+  margin: 0;
+  background-color: var(--couleur-sable);
+  color: var(--couleur-encre);
+  font-family: var(--police-texte);
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+h1, h2, h3 {
+  margin: 0;
+  color: var(--couleur-principale);
+  font-family: var(--police-titres);
+  font-weight: 700;
+  line-height: 1.15;
+}
+
+p, ul, figure, blockquote { margin: 0; }
+
+a { color: inherit; }
+
+img { display: block; max-width: 100%; height: auto; }
+
+:focus-visible {
+  outline: 3px solid var(--focus-couleur, var(--couleur-mangue-lisible));
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; }
+}

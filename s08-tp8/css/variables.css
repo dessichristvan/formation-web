@@ -1,0 +1,36 @@
+/* Charte « Le Comptoir Numérique » : toutes les valeurs de la designer */
+:root {
+  /* Couleurs */
+  --couleur-principale: #1F4E5F;        /* bleu canard */
+  --couleur-principale-fonce: #163945;  /* pied de page, survol */
+  --couleur-mangue: #F2A541;
+  --couleur-mangue-lisible: #995A0D;    /* surtitres sur fond clair */
+  --couleur-encre: #1D2730;
+  --couleur-encre-douce: #5B6770;
+  --couleur-brume: #D6E4E9;
+  --couleur-sable: #F7F5F0;
+  --couleur-blanc: #FFFFFF;
+  --couleur-bordure: #E3E0D8;
+
+  /* Polices */
+  --police-titres: "Space Grotesk", Arial, sans-serif;
+  --police-texte: "IBM Plex Sans", Arial, sans-serif;
+
+  /* Espacements (multiples de 8 px) */
+  --espace-1: 0.5rem;  /*  8 */
+  --espace-2: 1rem;    /* 16 */
+  --espace-3: 1.5rem;  /* 24 */
+  --espace-4: 2rem;    /* 32 */
+  --espace-6: 3rem;    /* 48 */
+  --espace-10: 5rem;   /* 80 */
+
+  /* Formes */
+  --rayon-bouton: 0.5rem;
+  --rayon-carte: 0.75rem;
+  --rayon-pilule: 999px;
+  --ombre-carte: 0 0.5rem 1.5rem rgb(31 78 95 / 8%);
+
+  /* Mise en page */
+  --largeur-conteneur: 70rem;  /* 1120 px */
+  --largeur-intro: 34rem;      /* 544 px */
+}
