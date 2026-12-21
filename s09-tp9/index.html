@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ayé Couture | Couture sur mesure à Yopougon</title>
+  <meta name="description" content="Robes, chemises et tenues de cérémonie sur mesure en wax et bazin, à Yopougon.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700&amp;family=Figtree:wght@400;600&amp;display=swap">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/composants.css">
+</head>
+<body class="page">
+  <header class="header">
+    <a class="header__logo" href="#accueil">Ayé Couture</a>
+    <nav class="header__nav" aria-label="Menu principal">
+      <a class="header__link" href="#prestations">Prestations</a>
+      <a class="header__link" href="#realisations">Réalisations</a>
+      <a class="header__link" href="#commande">Commander</a>
+      <a class="header__link" href="#avis">Avis</a>
+      <a class="header__link" href="#contact">Contact</a>
+    </nav>
+    <a class="button button--small header__call" href="tel:+2250700000000">Appeler</a>
+  </header>
+
+  <main>
+    <section class="hero" id="accueil" aria-labelledby="titre-accueil">
+      <div class="hero__content">
+        <h1 class="hero__title" id="titre-accueil">Votre pagne, cousu à votre mesure</h1>
+        <p class="hero__text">Robes, chemises et tenues de cérémonie en wax et en bazin, à l’atelier de Mme Ayé à Yopougon. Prêt en 7 jours, ou en 3 jours en express (+ 5 000 F CFA).</p>
+        <div class="hero__actions">
+          <a class="button" href="#contact">Prendre rendez-vous</a>
+          <a class="button button--outline" href="#realisations">Voir les créations</a>
+        </div>
+      </div>
+      <img class="hero__img" src="images/accueil-736.webp" width="736" height="981" alt="Longue robe de cérémonie en wax bleu et noir, ceinture nouée" srcset="images/accueil-400.webp 400w, images/accueil-736.webp 736w" sizes="(min-width: 64rem) 30rem, (min-width: 48rem) 45vw, 92vw" fetchpriority="high">
+    </section>
+
+    <section class="section" id="prestations" aria-labelledby="titre-prestations">
+      <h2 class="section__title" id="titre-prestations">Nos prestations</h2>
+      <ul class="services">
+        <li class="service">
+          <h3 class="service__name">Chemise homme</h3>
+          <p class="service__text">En pagne wax ou en bazin, coupée à vos mesures.</p>
+          <p class="service__price">à partir de <strong>12 000 F CFA</strong></p>
+        </li>
+        <li class="service">
+          <h3 class="service__name">Robe</h3>
+          <p class="service__text">Droite, évasée ou longue, selon le modèle choisi.</p>
+          <p class="service__price">à partir de <strong>18 000 F CFA</strong></p>
+        </li>
+        <li class="service">
+          <h3 class="service__name">Ensemble de cérémonie</h3>
+          <p class="service__text">Pour un mariage, un baptême ou une fête.</p>
+          <p class="service__price">à partir de <strong>35 000 F CFA</strong></p>
+        </li>
+        <li class="service">
+          <h3 class="service__name">Retouche</h3>
+          <p class="service__text">Ourlet, taille, fermeture. Tissu non compris.</p>
+          <p class="service__price">à partir de <strong>1 500 F CFA</strong></p>
+        </li>
+      </ul>
+    </section>
+
+    <section class="section" id="realisations" aria-labelledby="titre-realisations">
+      <h2 class="section__title" id="titre-realisations">Nos réalisations</h2>
+      <ul class="gallery">
+        <li class="gallery__item gallery__item--large">
+          <figure class="gallery__figure"><img class="gallery__img" src="images/robe-evasee.webp" width="640" height="960" alt="Longue robe bordeaux à corsage en wax doré" loading="lazy"><figcaption class="gallery__caption">Robe de soirée</figcaption></figure>
+        </li>
+        <li class="gallery__item">
+          <figure class="gallery__figure"><img class="gallery__img" src="images/robe-wax.webp" width="640" height="1137" alt="Robe courte évasée en wax à grandes fleurs" loading="lazy"><figcaption class="gallery__caption">Robe wax</figcaption></figure>
+        </li>
+        <li class="gallery__item">
+          <figure class="gallery__figure"><img class="gallery__img" src="images/chemise.webp" width="640" height="960" alt="Chemise homme à manches courtes en tissu à motifs et lin beige" loading="lazy"><figcaption class="gallery__caption">Chemise homme</figcaption></figure>
+        </li>
+        <li class="gallery__item">
+          <figure class="gallery__figure"><img class="gallery__img" src="images/boubou.webp" width="640" height="964" alt="Boubou bordeaux à broderie dorée avec foulard assorti" loading="lazy"><figcaption class="gallery__caption">Boubou brodé</figcaption></figure>
+        </li>
+        <li class="gallery__item">
+          <figure class="gallery__figure"><img class="gallery__img" src="images/bazin.webp" width="640" height="1024" alt="Grand boubou homme blanc brodé de motifs noirs" loading="lazy"><figcaption class="gallery__caption">Ensemble en bazin</figcaption></figure>
+        </li>
+        <li class="gallery__item">
+          <figure class="gallery__figure"><img class="gallery__img" src="images/tenue-homme.webp" width="640" height="960" alt="Tenue homme bordeaux avec liserés dorés" loading="lazy"><figcaption class="gallery__caption">Tenue de cérémonie</figcaption></figure>
+        </li>
+      </ul>
+    </section>
+
+    <section class="section section--dark" id="commande" aria-labelledby="titre-commande">
+      <h2 class="section__title" id="titre-commande">Comment ça marche</h2>
+      <ol class="steps">
+        <li class="steps__item"><h3 class="steps__name">Choix du modèle</h3><p>Apportez une photo ou choisissez à l’atelier.</p></li>
+        <li class="steps__item"><h3 class="steps__name">Prise de mesures</h3><p>Mme Ayé prend vos mesures et fixe le prix.</p></li>
+        <li class="steps__item"><h3 class="steps__name">Essayage</h3><p>Vous essayez la tenue, nous ajustons.</p></li>
+        <li class="steps__item"><h3 class="steps__name">Retrait</h3><p>Vous récupérez votre tenue à la date prévue.</p></li>
+      </ol>
+    </section>
+
+    <section class="section" id="avis" aria-labelledby="titre-avis">
+      <h2 class="section__title" id="titre-avis">Avis de clientes</h2>
+      <p class="section__note">Témoignages fictifs, inventés pour l’exercice.</p>
+      <div class="reviews">
+        <figure class="review"><blockquote class="review__text"><p>Ma robe pour le mariage de ma sœur tombait parfaitement dès le premier essayage.</p></blockquote><figcaption class="review__author">Mariam K. (fictive)</figcaption></figure>
+        <figure class="review"><blockquote class="review__text"><p>J’ai pris la formule express, ma tenue était prête le troisième jour.</p></blockquote><figcaption class="review__author">Prisca A. (fictive)</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact" aria-labelledby="titre-contact">
+      <div class="contact__info">
+        <h2 class="section__title" id="titre-contact">Nous contacter</h2>
+        <address class="contact__address">Ayé Couture, Yopougon, Abidjan</address>
+        <p>Du lundi au samedi, de 8 h à 19 h.</p>
+        <p><a class="contact__link" href="tel:+2250700000000">+225 07 00 00 00 00</a></p>
+        <p><a class="button button--outline" href="https://wa.me/2250700000000">Écrire sur WhatsApp</a></p>
+      </div>
+      <form class="form" action="#contact" method="get">
+        <label class="form__label" for="nom">Nom</label>
+        <input class="form__field" id="nom" name="nom" autocomplete="name" required minlength="2">
+        <label class="form__label" for="telephone">Téléphone (10 chiffres)</label>
+        <input class="form__field" id="telephone" name="telephone" type="tel" autocomplete="tel-national" inputmode="numeric" pattern="[0-9]{10}" required>
+        <label class="form__label" for="prestation">Type de prestation</label>
+        <select class="form__field" id="prestation" name="prestation" required>
+          <option value="">Choisissez</option>
+          <option>Chemise homme</option><option>Robe</option><option>Ensemble de cérémonie</option><option>Retouche</option>
+        </select>
+        <label class="form__label" for="message">Message</label>
+        <textarea class="form__field" id="message" name="message" rows="4" required></textarea>
+        <button class="button" type="submit">Demander un rendez-vous</button>
+        <p class="form__note">Formulaire de démonstration : aucune demande n’est envoyée.</p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Ayé Couture, Yopougon. Lundi au samedi, 8 h à 19 h.</p>
+    <p><a class="footer__link" href="#accueil">Revenir en haut</a></p>
+    <p>Atelier fictif créé pour l’exercice.</p>
+  </footer>
+</body>
+</html>
