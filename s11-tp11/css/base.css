@@ -1,0 +1,34 @@
+:root {
+  --indigo: #1d2452;
+  --bordeaux: #7a1f3d;
+  --or: #edb12f;
+  --fond: #f6f6fb;
+  --blanc: #fff;
+  --erreur: #b00020;
+  --titre: "Bricolage Grotesque", system-ui, sans-serif;
+  --texte: "Figtree", system-ui, sans-serif;
+  --e1: .5rem;
+  --e2: 1rem;
+  --e3: 1.5rem;
+  --e4: 2rem;
+  --e5: 4rem;
+  --c-texte: var(--indigo);
+  --c-fond: var(--fond);
+  --c-surface: var(--blanc);
+  --c-accent: var(--bordeaux);
+  --c-alerte: var(--erreur);
+  --c-erreur-fond: #fff0f2;
+  --marge: max(var(--e2), (100% - 72rem) / 2);
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 8rem; }
+body { margin: 0; font-family: var(--texte); line-height: 1.6; color: var(--c-texte); background: var(--c-fond); transition: background-color .3s, color .3s; }
+.page { display: grid; grid-template-columns: minmax(0, 1fr); grid-template-rows: auto 1fr auto; min-height: 100vh; }
+img { display: block; max-width: 100%; height: auto; }
+h1, h2, h3 { font-family: var(--titre); line-height: 1.1; margin: 0 0 var(--e2); overflow-wrap: break-word; }
+ul, ol { list-style: none; margin: 0; padding: 0; }
+a { color: inherit; }
+:focus-visible { outline: 3px solid var(--or); outline-offset: 3px; }
+@media (min-width: 64rem) { html { scroll-padding-top: 5rem; } }
+
+.theme-sombre { --c-texte: #f4eaee; --c-fond: #17121a; --c-surface: #241c28; --c-accent: #f08aa8; --c-alerte: #ff8a9b; --c-erreur-fond: #3a1520; color-scheme: dark; }

@@ -1,0 +1,32 @@
+.header__burger { padding: .35rem var(--e2); font: 600 .9rem var(--texte); color: var(--c-accent); background: transparent; border: 2px solid var(--c-accent); border-radius: 2rem; cursor: pointer; transition: background-color .2s, color .2s; }
+.header__burger:hover { color: var(--c-surface); background: var(--c-accent); }
+.header__nav { display: none; }
+.header__nav--ouvert { display: flex; flex-direction: column; gap: var(--e1); }
+
+@media (min-width: 48rem) {
+  .header__burger { display: none; }
+  .header__nav, .header__nav--ouvert { display: flex; flex-direction: row; gap: 0 var(--e2); }
+}
+@media (min-width: 64rem) {
+  .header__nav, .header__nav--ouvert { gap: 0 var(--e3); }
+}
+
+/* Thème sombre : bouton de l'en-tête */
+.header__theme { padding: .35rem var(--e2); font: 600 .9rem var(--texte); color: var(--c-accent); background: transparent; border: 2px solid var(--c-accent); border-radius: 2rem; cursor: pointer; transition: background-color .2s, color .2s; }
+.header__theme:hover { color: var(--c-surface); background: var(--c-accent); }
+
+/* Calculateur de devis */
+.devis__box { display: flex; flex-direction: column; gap: var(--e2); max-width: 38rem; padding: var(--e3); background: var(--c-surface); border-top: 6px solid var(--or); border-radius: .5rem; }
+.devis__fields { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--e2); }
+.devis__express { display: flex; align-items: center; gap: var(--e1); font-weight: 600; }
+.devis__express input { width: 1.25rem; height: 1.25rem; accent-color: var(--bordeaux); }
+.devis__total { margin: 0; font-size: 1.1rem; }
+.devis__montant { display: block; font: 700 clamp(1.8rem, 1.2rem + 3vw, 2.6rem) var(--titre); color: var(--c-accent); }
+.devis__note { margin: 0; font-size: .9rem; }
+@media (min-width: 48rem) {
+  .devis__fields { grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); }
+}
+
+/* Compteur de caractères */
+.form__counter { margin: 0; font-size: .9rem; }
+.form__counter--alerte { color: var(--c-alerte); font-weight: 600; }
