@@ -72,3 +72,18 @@ champQuantite.addEventListener("change", corrigerQuantiteVide);
 caseExpress.addEventListener("change", calculerDevis);
 calculerDevis();
 
+// ===== 4. Compteur de caractères =====
+const LIMITE_MESSAGE = 300;
+const SEUIL_ALERTE = 20;
+
+const champMessage = document.querySelector("#message");
+const compteur = document.querySelector(".form__counter");
+
+function mettreAJourCompteur() {
+  const restants = LIMITE_MESSAGE - champMessage.value.length;
+  compteur.textContent = `${restants} caractère${restants > 1 ? "s" : ""} restant${restants > 1 ? "s" : ""}`;
+  compteur.classList.toggle("form__counter--alerte", restants < SEUIL_ALERTE);
+}
+
+champMessage.addEventListener("input", mettreAJourCompteur);
+mettreAJourCompteur();
