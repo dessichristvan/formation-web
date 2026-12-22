@@ -19,3 +19,12 @@ function fermerMenuApresClic(evenement) {
 boutonMenu.addEventListener("click", basculerMenu);
 menu.addEventListener("click", fermerMenuApresClic);
 
+// ===== 2. Thème sombre =====
+const boutonTheme = document.querySelector(".header__theme");
+
+function basculerTheme() {
+  const estSombre = document.body.classList.toggle("theme-sombre");
+  boutonTheme.textContent = estSombre ? "Thème clair" : "Thème sombre";
+}
+
+boutonTheme.addEventListener("click", basculerTheme);
