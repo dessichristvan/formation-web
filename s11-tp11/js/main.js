@@ -28,3 +28,47 @@ function basculerTheme() {
 }
 
 boutonTheme.addEventListener("click", basculerTheme);
+
+// ===== 3. Calculateur de devis =====
+const PRIX_EXPRESS = 5000;
+const QUANTITE_MIN = 1;
+const QUANTITE_MAX = 10;
+
+const listePrestations = document.querySelector("#devis-prestation");
+const champQuantite = document.querySelector("#devis-quantite");
+const caseExpress = document.querySelector("#devis-express");
+const montantDevis = document.querySelector(".devis__montant");
+
+function formaterPrix(montant) {
+  return `${montant.toLocaleString("fr-FR")} F CFA`;
+}
+
+function lireQuantite() {
+  const quantite = Math.round(Number(champQuantite.value));
+  if (champQuantite.value === "" || !Number.isFinite(quantite)) {
+    return QUANTITE_MIN;
+  }
+  return Math.min(Math.max(quantite, QUANTITE_MIN), QUANTITE_MAX);
+}
+
+function calculerDevis() {
+  const prixUnitaire = Number(listePrestations.value);
+  const quantite = lireQuantite();
+  if (champQuantite.value !== "" && champQuantite.value !== String(quantite)) {
+    champQuantite.value = quantite;
+  }
+  const supplement = caseExpress.checked ? PRIX_EXPRESS : 0;
+  montantDevis.textContent = formaterPrix(prixUnitaire * quantite + supplement);
+}
+
+function corrigerQuantiteVide() {
+  champQuantite.value = lireQuantite();
+  calculerDevis();
+}
+
+listePrestations.addEventListener("change", calculerDevis);
+champQuantite.addEventListener("input", calculerDevis);
+champQuantite.addEventListener("change", corrigerQuantiteVide);
+caseExpress.addEventListener("change", calculerDevis);
+calculerDevis();
+
